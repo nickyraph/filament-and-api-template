@@ -20,4 +20,8 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
-config.bat
+
+# secrets (restored after malware removed it)
+.env
+.env.*
+!.env.example
